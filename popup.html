@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Domain JS/CSS</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <h1>Domain JS/CSS</h1>
+          <p id="scope" class="scope">Loading current page...</p>
+        </div>
+        <label class="switch" title="Enable snippets for this hostname">
+          <input id="enabled" type="checkbox">
+          <span></span>
+        </label>
+      </header>
+
+      <section id="notice" class="notice" hidden></section>
+
+      <section class="editor">
+        <label for="css">CSS</label>
+        <textarea id="css" spellcheck="false" autocomplete="off" placeholder="body { outline: 4px solid tomato; }"></textarea>
+      </section>
+
+      <section class="editor">
+        <label for="js">JavaScript</label>
+        <textarea id="js" spellcheck="false" autocomplete="off" placeholder="console.log('Hello from this hostname');"></textarea>
+      </section>
+
+      <footer class="actions">
+        <button id="save" type="button" class="primary">Save &amp; apply</button>
+        <button id="disable" type="button">Disable</button>
+        <button id="clear" type="button" class="danger">Clear</button>
+      </footer>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
